@@ -1,33 +1,40 @@
 <div align="center">
 
-<h1>Jev-Like Models and Decision Systems: A Survey</h1>
+<a href="https://github.com/OmniAI-Lab-CUHKSZ"><img src="assets/cuhksz_omniai_lab.png" width="460" alt="CUHKSZ | OmniAI Lab"/></a>
 
-<p><b>Typed Decisions · Model Construction · Agentic Integration · Co-Evolution</b></p>
+<a href="assets/jev_survey_logo.pdf"><img src="assets/jev_survey_logo.png" width="96" alt="Jev Survey logo"/></a>
+
+<h1>Jev-Like Models in Decision Systems:<br>A Survey and Benchmark</h1>
+
+<p><b>Typed Decisions · Model Construction · JevLimit Benchmark · Agentic Integration · Co-Evolution</b></p>
 
 <p>
-Yiwei Gao<sup>1*</sup>, Chenhao Zhang<sup>1*</sup>, Mingcheng Ye<sup>2*</sup>, Mingxuan Li<sup>1*</sup>, Junbo Zhang<sup>1*</sup>, Jiale Chen<sup>3*</sup>, Yucheng He<sup>1*</sup>,<br>
-Lizheng Zu<sup>3</sup>, Hongbin Xu<sup>4</sup>, Hehe Fan<sup>5</sup>, Baoyuan Wu<sup>1</sup>, Ming Li<sup>1†</sup>, Zheng Zhu<sup>6</sup>
+Yiwei Gao<sup>1*</sup>, Chenhao Zhang<sup>1*</sup>, Mingcheng Ye<sup>2*</sup>, Jiale Chen<sup>3*</sup>, Junbo Zhang<sup>1</sup>, Mingxuan Li<sup>1</sup>, Hongbin Xu<sup>4</sup>,<br>
+Hehe Fan<sup>5</sup>, Baoyuan Wu<sup>1</sup>, Ming Li<sup>1†</sup>, Zheng Zhu<sup>6</sup>, Boxin Shi<sup>7</sup>, Ehsan Adeli<sup>8</sup>
 </p>
 
 <p><sub>
 <sup>1</sup>The Chinese University of Hong Kong, Shenzhen &nbsp;
 <sup>2</sup>Beijing Institute of Technology &nbsp;
-<sup>3</sup>Shenzhen University<br>
-<sup>4</sup>South China University of Technology &nbsp;
+<sup>3</sup>Shenzhen University &nbsp;
+<sup>4</sup>South China University of Technology<br>
 <sup>5</sup>Zhejiang University &nbsp;
-<sup>6</sup>GigaAI<br>
+<sup>6</sup>GigaAI &nbsp;
+<sup>7</sup>Peking University &nbsp;
+<sup>8</sup>Stanford University<br>
 <sup>*</sup>Equal contribution &nbsp; <sup>†</sup>Corresponding author
 </sub></p>
 
 <p>
 <a href="https://www.preprints.org/manuscript/202611.2129/v1"><img src="https://img.shields.io/badge/Preprint-202611.2129-1E6BB8?style=for-the-badge" alt="Preprint 202611.2129"/></a>
 <a href="Jev-Like_Models_and_Decision_Systems_A_Survey.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Paper PDF"/></a>
+<a href="#jevlimit"><img src="https://img.shields.io/badge/JevLimit-Coming_Soon-0000FF?style=for-the-badge" alt="JevLimit benchmark, coming soon"/></a>
 <a href="#table-of-contents"><img src="https://img.shields.io/badge/Papers_%26_Resources-260-7C3AED?style=for-the-badge" alt="260 papers and resources"/></a>
 <a href="https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey/stargazers"><img src="https://img.shields.io/github/stars/OmniAI-Lab-CUHKSZ/Jev_Survey?style=for-the-badge&logo=github&color=F5B700" alt="GitHub stars"/></a>
 </p>
 <p>
 <img src="https://img.shields.io/badge/Coverage-Through_Oct_2026-2F5FE0?style=flat-square" alt="Coverage through October 2026"/>
-<img src="https://img.shields.io/badge/Last_Update-2026--11--20-0EA5E9?style=flat-square" alt="Last update 2026-11-20"/>
+<img src="https://img.shields.io/badge/Last_Update-2026--12--06-0EA5E9?style=flat-square" alt="Last update 2026-12-06"/>
 <a href="https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-4B8278?style=flat-square" alt="PRs welcome"/></a>
 </p>
 
@@ -36,6 +43,7 @@ Lizheng Zu<sup>3</sup>, Hongbin Xu<sup>4</sup>, Hehe Fan<sup>5</sup>, Baoyuan Wu
 <a href="#evolution">Evolution</a> ·
 <a href="#building-jev-models">Building Jev</a> ·
 <a href="#datasets-and-benchmarks">Datasets &amp; Benchmarks</a> ·
+<a href="#jevlimit">JevLimit</a> ·
 <a href="#agentic-workflows">Agentic Workflows</a> ·
 <a href="#domain-applications">Applications</a> ·
 <a href="#future-directions">Future Directions</a> ·
@@ -53,6 +61,7 @@ Lizheng Zu<sup>3</sup>, Hongbin Xu<sup>4</sup>, Hehe Fan<sup>5</sup>, Baoyuan Wu
 
 ## 📰 News
 
+- **[2026/12/06]** <img src="assets/jevlimit_logo.png" height="16" alt="JevLimit logo"/> We release [**JevLimit**](#jevlimit), a comprehensive benchmark for Jev-like decision models, together with the updated survey ([PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf)). Code and data are coming soon.
 - **[2026/11/20]** 📢 Our survey is now available on [Preprints.org](https://www.preprints.org/manuscript/202611.2129/v1).
 - **[2026/11/18]** 📄 The survey paper is finalized ([PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf)).
 - **[2026/11/10]** 🚀 We release **Jev Survey**, a curated collection of papers, models, and benchmarks on Jev and typed decision models.
@@ -65,7 +74,7 @@ Lizheng Zu<sup>3</sup>, Hongbin Xu<sup>4</sup>, Hehe Fan<sup>5</sup>, Baoyuan Wu
 
 ## 📖 Overview
 
-> **Abstract.** Large language model (LLM) agents repeatedly judge which information matters and what action to take. Generating an extended response for every judgment can be costly, particularly in tasks that require frequent or rapid decisions. **Typed decision models** such as **Jev** provide an alternative by returning bounded choices, scores, or probabilities that programs can use directly. This survey reviews commercial Jev, open Jev-like models, and their use in agent systems. We organize their mechanisms and operating conditions around **decision space**, **information state**, and **computation policy**, then examine workflow functions, runtime coordination, and system improvement. Our analysis shows that a decision model's effectiveness depends on the evidence and alternatives it receives, while the benefit of collaboration depends on how judgments guide computation and execution.
+> **Abstract.** Large language model (LLM) agents repeatedly perform routine tasks requiring rapid, structured judgments. However, deliberating at every step is computationally costly and often unnecessary. Emerging decision models such as **Jev** provide **typed judgments** for programmatic use, yet their effectiveness in complex workflows depends on coordination with reasoning and execution. This survey traces the evolution of Jev and open Jev-like models, reviewing model architectures, the design of decision spaces, inference reliability, training data, and evaluation benchmarks. We introduce **JevLimit**, a benchmark for grounded choice and judgments at supplied workflow states. Its decision track tests how models respond to changes in the evidence and the presentation of answer options. The results expose limitations in assessing evidence sufficiency and composing rules, together with uneven performance across workflow judgments. Beyond these aspects, we review applications of decision models and their roles as components in agent workflows, analyze runtime coordination alongside the use of execution feedback to refine model behavior and guide system-level updates. Finally, we discuss Jev's limitations and identify three open research questions to guide future work.
 
 The overview figure follows decision capabilities through three stages:
 
@@ -124,6 +133,7 @@ System 1 and System 2 are used here as **computational roles** rather than fixed
 - [Datasets and Benchmarks](#datasets-and-benchmarks)
   - [Training Data and Supervision](#training-data)
   - [Evaluation Benchmarks](#evaluation-benchmarks)
+  - [JevLimit: Capabilities and Limits](#jevlimit)
   - [Key Empirical Findings](#key-findings)
   - [Evaluation Limitations and Gaps](#evaluation-gaps)
 - [Jev in Agentic Workflows](#agentic-workflows)
@@ -592,6 +602,37 @@ Existing evaluations fall into general-purpose, capability-specific/diagnostic, 
 - **`arXiv 2026`** Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of System-1 Decision Models for LLM Agent Harnesses. [[paper](https://arxiv.org/abs/2610.02267v1)]
 - **`arXiv 2026`** BLADE: Auditing Information Use for Failure Attribution in LLM Multi-Agent Systems. [[paper](https://arxiv.org/abs/2610.18780v1)]
 
+<a id="jevlimit"></a>
+
+### <img src="assets/jevlimit_logo.png" height="24" alt="JevLimit logo"/> JevLimit: Capabilities and Limits
+
+<p>
+<a href="Jev-Like_Models_and_Decision_Systems_A_Survey.pdf"><img src="https://img.shields.io/badge/Paper-Section_4.2-B31B1B?style=flat-square" alt="Paper Section 4.2"/></a>
+<img src="https://img.shields.io/badge/Code_%26_Data-Coming_Soon-0000FF?style=flat-square" alt="Code and data coming soon"/>
+</p>
+
+**JevLimit** is the benchmark introduced with this survey for Jev-like decision models. It compares Jev, other typed decision models, and general-purpose LLMs on two tracks.
+
+<div align="center">
+
+| Track | What it tests | Scale |
+| :--- | :--- | :--- |
+| **Static decision track** | *Grounded choice*: similar options, reordered or reformatted options, distractor evidence, missing or conflicting evidence, multi-step reasoning. *Focused tasks*: evidence sufficiency, rule composition, and paired evidence changes. | 11,976 grounded-choice items<br>3,000 focused items<br>360 three-item evidence-change sets |
+| **Agent workflow track** | Six judgment types at supplied workflow states from ALFWorld, AppWorld, and ToolSandbox: facts (T1), state updates (T2), next action (T3), multi-condition actions (T4), action effects (T5), rejection or selection (T6). | 3,613 main questions<br>387 controls<br>296 tasks |
+
+</div>
+
+**Main observations**
+
+- On evidence sufficiency, hosted decision configurations (median 64.0%) are close to general-purpose LLMs (62.6%); on rule composition they lead clearly (81.0% vs. 59.1%).
+- All 23 local configurations score lower on the actions-and-effects subset than on the remaining agent questions, with a median gap of 13.0 points for decision models and 16.7 for LLMs.
+- Rejection or selection is the hardest agent task for nine local decision configurations; when no candidate is acceptable, they still pick an action 37.7% of the time (median).
+
+<p align="center">
+<a href="assets/jevlimit_cross_benchmark.pdf"><img src="assets/jevlimit_cross_benchmark.png" width="70%" alt="Cross-benchmark Spearman rank correlations between JevLimit and external benchmarks."/></a>
+</p>
+<p align="center"><sub><i>Cross-benchmark Spearman rank correlations for nine model entries matched by name. Rows use DecisionPivot group accuracy, System1-Arena static accuracy, and SO-Arena overall score; scores retain their original evaluation settings.</i></sub></p>
+
 <a id="key-findings"></a>
 
 ### Key Empirical Findings
@@ -1005,15 +1046,15 @@ Agent frameworks, calibration and selective prediction, adaptive computation, an
 
 ## 📝 Citation
 
-If you find this survey or repository useful, please cite our paper ([Preprint](https://www.preprints.org/manuscript/202611.2129/v1) · [PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf)) and consider giving the repository a star.
+If you find this survey, JevLimit, or this repository useful, please cite our paper ([Preprint](https://www.preprints.org/manuscript/202611.2129/v1) · [PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf)) and consider giving the repository a star.
 
 ```bibtex
 @misc{jev_survey_2026,
-  title        = {Jev-Like Models and Decision Systems: A Survey},
+  title        = {Jev-Like Models in Decision Systems: A Survey and Benchmark},
   author       = {Gao, Yiwei and Zhang, Chenhao and Ye, Mingcheng and
-                  Li, Mingxuan and Zhang, Junbo and Chen, Jiale and
-                  He, Yucheng and Zu, Lizheng and Xu, Hongbin and
-                  Fan, Hehe and Wu, Baoyuan and Li, Ming and Zhu, Zheng},
+                  Chen, Jiale and Zhang, Junbo and Li, Mingxuan and
+                  Xu, Hongbin and Fan, Hehe and Wu, Baoyuan and
+                  Li, Ming and Zhu, Zheng and Shi, Boxin and Adeli, Ehsan},
   year         = {2026},
   howpublished = {Preprints.org, 202611.2129},
   url          = {https://www.preprints.org/manuscript/202611.2129/v1}
