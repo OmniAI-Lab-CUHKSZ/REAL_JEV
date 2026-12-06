@@ -26,14 +26,15 @@ Hehe Fan<sup>5</sup>, Baoyuan Wu<sup>1</sup>, Ming Li<sup>1†</sup>, Zheng Zhu<
 </sub></p>
 
 <p>
+<a href="https://jev-survey-and-benchmark.netlify.app/"><img src="https://img.shields.io/badge/Project-Website-087F75?style=for-the-badge" alt="Project website"/></a>
 <a href="https://www.preprints.org/manuscript/202611.2129/v1"><img src="https://img.shields.io/badge/Preprint-202611.2129-1E6BB8?style=for-the-badge" alt="Preprint 202611.2129"/></a>
 <a href="Jev-Like_Models_and_Decision_Systems_A_Survey.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Paper PDF"/></a>
-<a href="#jevlimit"><img src="https://img.shields.io/badge/JevLimit-Coming_Soon-0000FF?style=for-the-badge" alt="JevLimit benchmark, coming soon"/></a>
-<a href="#table-of-contents"><img src="https://img.shields.io/badge/Papers_%26_Resources-260-7C3AED?style=for-the-badge" alt="260 papers and resources"/></a>
+<a href="#jevlimit"><img src="https://img.shields.io/badge/JevLimit-Benchmark-0000FF?style=for-the-badge" alt="JevLimit benchmark"/></a>
+<a href="#table-of-contents"><img src="https://img.shields.io/badge/Survey_References-316-7C3AED?style=for-the-badge" alt="316 references in the survey"/></a>
 <a href="https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey/stargazers"><img src="https://img.shields.io/github/stars/OmniAI-Lab-CUHKSZ/Jev_Survey?style=for-the-badge&logo=github&color=F5B700" alt="GitHub stars"/></a>
 </p>
 <p>
-<img src="https://img.shields.io/badge/Coverage-Through_Oct_2026-2F5FE0?style=flat-square" alt="Coverage through October 2026"/>
+<img src="https://img.shields.io/badge/Coverage-Through_Dec_2026-2F5FE0?style=flat-square" alt="Coverage through December 2026"/>
 <img src="https://img.shields.io/badge/Last_Update-2026--12--06-0EA5E9?style=flat-square" alt="Last update 2026-12-06"/>
 <a href="https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-4B8278?style=flat-square" alt="PRs welcome"/></a>
 </p>
@@ -61,7 +62,7 @@ Hehe Fan<sup>5</sup>, Baoyuan Wu<sup>1</sup>, Ming Li<sup>1†</sup>, Zheng Zhu<
 
 ## 📰 News
 
-- **[2026/12/06]** <img src="assets/jevlimit_logo.png" height="16" alt="JevLimit logo"/> We release [**JevLimit**](#jevlimit), a comprehensive benchmark for Jev-like decision models, together with the updated survey ([PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf)). Code and data are coming soon.
+- **[2026/12/06]** <img src="assets/jevlimit_logo.png" height="16" alt="JevLimit logo"/> We release [**JevLimit**](#jevlimit), a comprehensive benchmark for Jev-like decision models, together with the updated survey ([PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf)). The [project website](https://jev-survey-and-benchmark.netlify.app/) walks through typed judgments and the benchmark. Code and data are coming soon.
 - **[2026/11/20]** 📢 Our survey is now available on [Preprints.org](https://www.preprints.org/manuscript/202611.2129/v1).
 - **[2026/11/18]** 📄 The survey paper is finalized ([PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf)).
 - **[2026/11/10]** 🚀 We release **Jev Survey**, a curated collection of papers, models, and benchmarks on Jev and typed decision models.
@@ -118,6 +119,8 @@ System 1 and System 2 are used here as **computational roles** rather than fixed
 <a id="table-of-contents"></a>
 
 ## 🗂️ Table of Contents
+
+The topic lists cover all 316 references in the survey and include additional related reading. A work can appear under more than one topic.
 
 <details>
 <summary><b>Explore the collection</b></summary>
@@ -280,10 +283,24 @@ A pretrained language model already encodes much of what a judgment needs. Turni
 
 ### Decision Readout
 
+The survey groups models by how they encode the candidates. A joint encoder reads the request and the whole list together. A candidate-wise cross-encoder reads each request–candidate pair separately. A factorized model encodes the request and candidates separately, so it can reuse candidate vectors across requests.
+
 #### Vocabulary-Based Readout
 
-Assign each candidate a code and score it with the LM vocabulary head, correcting for label and order priors.
+A joint encoder can assign each candidate a code and score it with the vocabulary head. Some models correct for label or order priors. Others use a compact head over answer codes.
 
+- **`Hugging Face 2026`** Nimble-v4-max. [[model](https://huggingface.co/bespokelabs/Nimble-v4-max)]
+- **`Hugging Face 2026`** basal-omni-2.0-max. [[model](https://huggingface.co/Remek/basal-omni-2.0-max)]
+- **`Hugging Face 2026`** Rene-1-31B. [[model](https://huggingface.co/salfatigroup/rene-1-31b-fp8)]
+- **`GitHub 2026`** Strands Decider: Pointer and Answer-Code Architectures. [[code](https://github.com/strands-labs/strands-decider/blob/main/designs/architecture.md)]
+- **`arXiv 2026`** GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers. [[paper](https://arxiv.org/abs/2611.26509v2)]
+- **`Hugging Face 2026`** JEV-27B: Detachable Decision and Generation Blocks. [[model](https://huggingface.co/autotrust/JEV-27B)]
+- **`Hugging Face 2026`** AnyJev Tacitus 31B. [[model](https://huggingface.co/morriszjm/AnyJev-Tacitus-31B)]
+- **`GitHub 2026`** Torchcast Decision 12B. [[code](https://github.com/Torchcast-AI/torchcast-decision-12b)]
+- **`Hugging Face 2026`** Sieve-31B-v3. [[model](https://huggingface.co/sthanika-ai/Sieve-31B-v3)]
+- **`Hugging Face 2026`** mammoth-1 and elephant-1: Frontier Decision Models. [[model](https://huggingface.co/baselabs/mammoth-1)]
+- **`Hugging Face 2026`** H2O Lightning Bolt 74B. [[model](https://huggingface.co/h2oai/h2o-lightning-bolt-74b)]
+- **`Hugging Face 2026`** T-Decision-1: Russian and English Decision Models. [[model](https://huggingface.co/t-tech/T-Decision-1-27B)]
 - **`arXiv 2026`** LLM-as-Jev: LLMs Are Already Jev-Style Decision Models – When and How to Fine-Tune Them. [[paper](https://arxiv.org/abs/2610.02076v3)]
 - **`arXiv 2026`** Koa-decision: Fast and Consistent Structured Decision Making with Generative LLMs. [[paper](https://arxiv.org/abs/2609.36115v2)]
 - **`arXiv 2026`** AnyJev Technical Report. [[paper](https://arxiv.org/abs/2610.00831v1)] [[code](https://github.com/nokia-applied-research/AnyJev)]
@@ -292,6 +309,13 @@ Assign each candidate a code and score it with the LM vocabulary head, correctin
 
 A dedicated head scores candidates from backbone hidden states, either jointly encoded or per option.
 
+- **`Hugging Face 2026`** Valen-Decision-1.5: Block-Bidirectional Decision and Grounding Models. [[model](https://huggingface.co/Valen-Team/Valen-Decision-1.5-4B)]
+- **`Hugging Face 2026`** RSI-Jev v7.0-VL: Multi-Depth Decision Heads with Retained Knowledge. [[model](https://huggingface.co/shgao/rsi-jev-v7.0-vl-4b)]
+- **`Hugging Face 2026`** KEV: Current 27B Decision Model. [[model](https://huggingface.co/jaredpalmer/kev-27b)]
+- **`GitHub 2026`** Jeeves: Reasoning Improves Jev-like Decisions. [[code](https://github.com/PostHog/jeeves)]
+- **`Hugging Face 2026`** Model card: nev-0.8b. [[model](https://huggingface.co/VictorNanka/nev-0.8b)]
+- **`Hugging Face 2026`** Clef-Flash. [[model](https://huggingface.co/Cloudflare/clef-flash)]
+- **`Hugging Face 2026`** Clef-Omni. [[model](https://huggingface.co/Cloudflare/clef-omni)]
 - **`Hugging Face 2026`** Laya: Official Model Card. [[model](https://huggingface.co/convaiinnovations/laya)]
 - **`Hugging Face 2026`** Kev-4B (Kev 1.0): Official Model Card. [[model](https://huggingface.co/jaredpalmer/kev-4b)]
 - **`arXiv 2026`** Joint or Per-Option? Compact Encoders for Closed-Set Decisions from 17 Million to 1 Billion Parameters. [[paper](https://arxiv.org/abs/2610.30970v1)] [[code](https://github.com/tardellirs/CrivO-decision-encoders)]
@@ -301,13 +325,24 @@ A dedicated head scores candidates from backbone hidden states, either jointly e
 
 Whether a candidate's score may depend on the other candidates: isolated scoring versus set-aware scoring with a null outcome.
 
+- **`Hugging Face 2026`** FRIDA-Decisions-V2-1.8B. [[model](https://huggingface.co/ai-forever/FRIDA-Decisions-V2-1.8B)]
+- **`GitHub 2026`** Open-Jev: Open Decision Models with Candidate-Wise Scoring. [[code](https://github.com/Zefan-Cai/Open-Jev)]
+- **`Hugging Face 2026`** NanoJev—A nano replica of Jev. [[model](https://huggingface.co/C-Tianyu/NanoJev)]
 - **`arXiv 2026`** Prism-1: Position- and Rival-Independent Scoring for System One Models. [[paper](https://arxiv.org/abs/2610.22066v2)]
 - **`arXiv 2026`** Jeva: System One Models from First Principles. [[paper](https://arxiv.org/abs/2610.18773v2)] [[code](https://github.com/LiQiiiii/Jeva)]
 
 #### Shared Computation
 
-Reusing cached candidate or evidence encodings across questions, modalities, and between decision and generation.
+Models can reuse evidence across questions, add image or audio encoders, or share computation between decision and generation.
 
+- **`Hugging Face 2026`** StandardOne-8B. [[model](https://huggingface.co/StandardThinking/StandardOne-8B)]
+- **`Hugging Face 2026`** pplx-decider-v1.3. [[model](https://huggingface.co/perplexity-ai/pplx-decider-v1.3)]
+- **`Hugging Face 2026`** d3-ultra: A Multimodal Decision Model. [[model](https://huggingface.co/vllm-sr/d3-ultra)]
+- **`Hugging Face 2026`** groundhog-1: An Open Calibrated Decision Model. [[model](https://huggingface.co/baselabs/groundhog-1)]
+- **`Hugging Face 2026`** DuplexJev-32B-Para. [[model](https://huggingface.co/adventists-ai/DuplexJev-32B-Para)]
+- **`GitHub 2026`** OneJev: Open Multimodal System One Decision Models. [[code](https://github.com/OmniJev/OneJev)]
+- **`Hugging Face 2026`** REAX 1.3. [[model](https://huggingface.co/decisionmodels/REAX-1.3)]
+- **`Hugging Face 2026`** Copernicus 57B. [[model](https://huggingface.co/Poindexter-Labs/Copernicus-57B)]
 - **`arXiv 2026`** Dyad: Extending Large Language Models with Native Typed Decision-Making. [[paper](https://arxiv.org/abs/2609.36116)]
 - **`arXiv 2026`** Seeing the Options: What Should a Visual Candidate See? [[paper](https://arxiv.org/abs/2610.33702)]
 - **`arXiv 2026`** Verdict: Encode Once, Decide Many. [[paper](https://arxiv.org/abs/2610.20778v1)]
@@ -339,6 +374,7 @@ Read candidate likelihoods from frozen weights, calibrate with a fitted temperat
 
 Update the readout, the backbone (e.g., via LoRA), or only one side of a dual encoder.
 
+- **`Hugging Face 2026`** Decider-31B. [[model](https://huggingface.co/Mapika/decider-31b)]
 - **`arXiv 2026`** Releasing the Inner Jev: A Simple Recipe for Open Decision Models. [[paper](https://arxiv.org/abs/2610.17205v1)]
 - **`arXiv 2026`** Our Own Jev: Typed Decisions in One Forward Pass, from an In-House Judge to Open LoRA Models. [[paper](https://arxiv.org/abs/2610.29052v1)]
 - **`arXiv 2026`** Dyad: Extending Large Language Models with Native Typed Decision-Making. [[paper](https://arxiv.org/abs/2609.36116)]
@@ -347,6 +383,9 @@ Update the readout, the backbone (e.g., via LoRA), or only one side of a dual en
 
 Gold labels, ordinal targets, soft teacher distributions, counterfactual edits, order-consistency, and on-policy recovery states.
 
+- **`Hugging Face 2026`** Logits-Sigma-1. [[model](https://huggingface.co/logitshq/Logits-Sigma-1)]
+- **`Hugging Face 2026`** FlexDM-LoRA 2.1. [[model](https://huggingface.co/1000luca/FlexDM-LoRA-v2.1)]
+- **`Hugging Face 2026`** Bobcat Flash 1.2. [[model](https://huggingface.co/sanghwa-na/bobcat-flash-1.2)]
 - **`arXiv 2026`** Visual Jev: Accurate and Efficient Decisions from Shared Visual Context. [[paper](https://arxiv.org/abs/2609.25845v1)] [[code](https://github.com/guanxuyu-sv/Visual-Jev)]
 - **`arXiv 2026`** RubriX: A Fast, Fine-Tunable Non-Autoregressive Rubric Judge. [[paper](https://arxiv.org/abs/2610.34875v1)]
 - **`arXiv 2026`** General Decision Models: Benchmarking and Insights Beyond Jev. [[paper](https://arxiv.org/abs/2610.03935v2)]
@@ -418,6 +457,9 @@ After encoding a request, a model can read out a decision directly, follow a pre
 
 #### Direct Judgment
 
+- **`Hugging Face 2026`** Jevify: Qwen-AgentWorld-35B-A3B Readout Fine-Tuning with Coherence. [[model](https://huggingface.co/Praveenrajus/jevify-qwen-agentworld-35b-a3b-readout-coh)]
+- **`Hugging Face 2026`** KnowLine-31B-Gen2. [[model](https://huggingface.co/PelaAI/KnowLine-31B-Gen2)]
+- **`Hugging Face 2026`** Cerno 27B v1.1. [[model](https://huggingface.co/apertixai/cerno-27b-v1.1)]
 - **`arXiv 2026`** FunDM: Cheap & Label-Free Decision Models from Frozen Language Models. [[paper](https://arxiv.org/abs/2610.17175v1)]
 
 #### Fixed Reasoning
@@ -512,7 +554,7 @@ Backbones and adaptation strategies of representative Jev and Jev-like models, t
 
 ## 📊 Datasets and Benchmarks
 
-Training data specify the decision targets and situations available to the learner; evaluation tests how the resulting capabilities extend beyond those examples. The tables below are taken from the survey. Click a name to open the paper.
+Training data specify the decision targets and situations available to the learner. Evaluation tests how the resulting capabilities extend beyond those examples. The tables below summarize selected training resources and evaluation protocols. The topic lists link to additional work discussed in the survey.
 
 <a id="training-data"></a>
 
@@ -538,6 +580,8 @@ Supervision differs in both its targets and the situations it covers: a selected
 
 <sub>**Gold**: benchmark, human, or rubric labels. **Soft**: model- or teacher-derived probability targets. **Contrast**: paired, counterfactual, or evidence-ablated views. **Recovery**: states that follow deliberately induced errors. ● primary training signal, ◐ partial. Counts keep each study's original units.<br>† Splits share the task generator, and some early states repeat across splits. ‡ Held out at test but not fully at validation; also evaluated on human-labelled benchmarks.</sub>
 
+- **`Hugging Face 2026`** tasksource-jev-typed-decisions. [[dataset](https://huggingface.co/datasets/tasksource/tasksource-jev-typed-decisions)]
+- **`Hugging Face 2026`** Valen-Training-General-100k. [[dataset](https://huggingface.co/datasets/Valen-Team/Valen-Training-General-100k)]
 - **`arXiv 2026`** General Decision Models: Benchmarking and Insights Beyond Jev. [[paper](https://arxiv.org/abs/2610.03935v2)]
 - **`arXiv 2026`** Visual Jev: Accurate and Efficient Decisions from Shared Visual Context. [[paper](https://arxiv.org/abs/2609.25845v1)] [[code](https://github.com/guanxuyu-sv/Visual-Jev)]
 - **`arXiv 2026`** UniJev: Separating Accuracy from Calibration in Trimodal System One Decision Models. [[paper](https://arxiv.org/abs/2610.25784v1)]
@@ -549,7 +593,7 @@ Supervision differs in both its targets and the situations it covers: a selected
 
 ### Evaluation Benchmarks
 
-Existing evaluations fall into general-purpose, capability-specific/diagnostic, and agent-oriented studies, and differ in which protocol they use and which dimensions they measure.
+The survey covers four kinds of evaluation. They test general capabilities, specific decision behaviors, robustness to adversarial or multimodal inputs, and agent performance during interaction.
 
 <div align="center">
 
@@ -579,11 +623,14 @@ Existing evaluations fall into general-purpose, capability-specific/diagnostic, 
 
 #### General-Purpose Evaluations
 
+- **`arXiv 2026`** SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models. [[paper](https://arxiv.org/abs/2611.15777v1)]
+- **`Resource 2026`** JevBench: Decision Model Benchmark Methodology. [[link](https://benchmarkheaven.com/jev-models/methodology)]
 - **`arXiv 2026`** Evaluating and Benchmarking the System One Model Jev. [[paper](https://arxiv.org/abs/2609.37647v1)] [[code](https://github.com/AppliedMachineLearning-Lab/jev-benchmarking)]
 - **`arXiv 2026`** General Decision Models: Benchmarking and Insights Beyond Jev. [[paper](https://arxiv.org/abs/2610.03935v2)]
 
 #### Capability-Specific and Diagnostic Evaluations
 
+- **`Resource 2026`** JevBench: Metamorphic Coherence Testing for Typed Probabilistic Decision Models. [[link](https://jevbench.github.io/)]
 - **`arXiv 2026`** TypedBench: A Benchmark for Calibration, Framing Sensitivity, and Cost in System One Decision Models. [[paper](https://arxiv.org/abs/2610.11392v2)]
 - **`arXiv 2026`** DecisionPivot: A Diagnostic Benchmark for Decision Models in LLM Systems. [[paper](https://arxiv.org/abs/2610.28522v1)] [[code](https://github.com/StartLuxLabs/DecisionPivot)]
 - **`arXiv 2026`** GraphDecisionBench: Benchmarking System One Models on Graph Tasks. [[paper](https://arxiv.org/abs/2610.06354v3)] [[code](https://github.com/VictorYXL/GraphDecisionBench)]
@@ -593,10 +640,16 @@ Existing evaluations fall into general-purpose, capability-specific/diagnostic, 
 - **`arXiv 2026`** When the Right Answer Is Missing: An Arithmetic-Dependent Rejection Bottleneck in Jev. [[paper](https://arxiv.org/abs/2609.39496v1)]
 - **`arXiv 2026`** Jev thinks "I don't know'', but doesn't say it: Introducing Sys1Cal-v1 Dataset for Probability Calibration. [[paper](https://arxiv.org/abs/2609.35342v1)] [[code](https://github.com/little-g-ai/Sys1Cal-v1)]
 - **`arXiv 2026`** Probability Contracts: Accuracy, Coherence, and Decisions Across LLM Interfaces. [[paper](https://arxiv.org/abs/2609.37470v2)]
+
+#### Adversarial and Multimodal Robustness Evaluations
+
 - **`arXiv 2026`** JevAdvBench: A Benchmark and Black-Box Attacks for Reinforcement Learning for Calibrated Decisions Models. [[paper](https://arxiv.org/abs/2609.31142v2)] [[code](https://github.com/JevAdvBench/JevAdvBench)]
+- **`arXiv 2026`** DecisionRobust: Benchmarking Robustness for JEV Style Decision Models Across Text and Vision. [[paper](https://arxiv.org/abs/2610.19118v1)]
+- **`arXiv 2026`** VisualJevBench: A Benchmark and Black-Box Attacks for Visual Typed Decision Models. [[paper](https://arxiv.org/abs/2611.25435v1)]
 
 #### Agent-Oriented and Interactive Evaluations
 
+- **`arXiv 2026`** The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock. [[paper](https://arxiv.org/abs/2610.20665v1)]
 - **`arXiv 2026`** System1-Arena: Which Decisions Can Be Left to System 1? [[paper](https://arxiv.org/abs/2610.21244v1)] [[code](https://github.com/TianyuCodings/S1-Arena)]
 - **`arXiv 2026`** JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs. [[paper](https://arxiv.org/abs/2610.21412v1)] [[code](https://github.com/JevAgentHarnesS/JevAgentHarnEsS)]
 - **`arXiv 2026`** Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of System-1 Decision Models for LLM Agent Harnesses. [[paper](https://arxiv.org/abs/2610.02267v1)]
@@ -632,6 +685,39 @@ Existing evaluations fall into general-purpose, capability-specific/diagnostic, 
 <a href="assets/jevlimit_cross_benchmark.pdf"><img src="assets/jevlimit_cross_benchmark.png" width="70%" alt="Cross-benchmark Spearman rank correlations between JevLimit and external benchmarks."/></a>
 </p>
 <p align="center"><sub><i>Cross-benchmark Spearman rank correlations for nine model entries matched by name. Rows use DecisionPivot group accuracy, System1-Arena static accuracy, and SO-Arena overall score; scores retain their original evaluation settings.</i></sub></p>
+
+<details>
+<summary>Model cards, release notes, and technical reports for the JevLimit comparison</summary>
+
+**Decision models**
+
+- **`Resource 2026`** Jev: For the builders AND dreamers. [[link](https://typesafe.ai/blog/jev-1-14)]
+- **`Resource 2026`** d1.2: State-of-the-Art Omnimodal Decision Models. [[link](https://www.liquid.ai/blog/d1-2)]
+- **`Resource 2026`** HeyGen Decision 1: Fast, Calibrated Judgments for all Your Decisions. [[link](https://www.heygen.com/research/heygen-decision-1)]
+- **`Resource 2026`** Microsoft-Decision-1.1 is now generally available for fast, low-cost decision making. [[link](https://commandline.microsoft.com/microsoft-decision-model-ga/)]
+- **`Resource 2026`** Gemini Decision 1. [[link](https://aistudio.google.com/docs/models/gemini-decision-1)]
+- **`Resource 2026`** Decisions. [[link](https://developers.openai.com/api/docs/guides/decisions)]
+- **`Resource 2026`** d1-ultra: State-of-the-Art Decision Model. [[link](https://www.liquid.ai/blog/d1-ultra)]
+- **`Hugging Face 2026`** pplx-decider-v1.2. [[model](https://huggingface.co/perplexity-ai/pplx-decider-v1.2)]
+- **`Hugging Face 2026`** pplx-decider-flash-v1.3. [[model](https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.3)]
+- **`Hugging Face 2026`** pplx-decider-flash-v1.2. [[model](https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.2)]
+- **`Hugging Face 2026`** Valen-0.8B. [[model](https://huggingface.co/Valen-Team/Valen-0.8B)]
+- **`GitHub 2026`** SII-Decision. [[code](https://github.com/amazingljy1206/SII-Decision)]
+
+**General-purpose language models**
+
+- **`Resource 2026`** Qwen3.5: Towards Native Multimodal Agents. [[link](https://qwen.ai/blog?id=qwen3.5)]
+- **`Hugging Face 2026`** Qwen3.8-27B. [[model](https://huggingface.co/Qwen/Qwen3.8-27B)]
+- **`Hugging Face 2026`** GLM-5.3-Flash. [[model](https://huggingface.co/zai-org/GLM-5.3-Flash)]
+- **`arXiv 2026`** MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement. [[paper](https://arxiv.org/abs/2610.11959)]
+- **`Resource 2026`** MiniMax M3.1 Flash: Redefining Agent Performance and Cost. [[link](https://www.minimax.io/blog/minimax-m31f)]
+- **`arXiv 2026`** DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence. [[paper](https://arxiv.org/abs/2606.19348)]
+- **`Hugging Face 2026`** DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression. [[model](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)]
+- **`Hugging Face 2026`** Hy3. [[model](https://huggingface.co/tencent/Hy3)]
+- **`Hugging Face 2026`** Hy4. [[model](https://huggingface.co/tencent/Hy4)]
+- **`Hugging Face 2026`** Hy4-flash. [[model](https://huggingface.co/tencent/Hy4-flash)]
+
+</details>
 
 <a id="key-findings"></a>
 
@@ -873,6 +959,8 @@ Execution feedback can also guide revisions that carry over to subsequent runs, 
 
 #### Feedback-Driven System Improvement
 
+- **`arXiv 2026`** Think Once, Act Fast: Cost-Effective Recursive Self-Improvement for Decision Model Harness. [[paper](https://arxiv.org/abs/2611.22432v3)]
+- **`Resource 2026`** Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement. [[link](https://decisionplayground.agentscope.io/blog/assets/piccolo-technical-report.pdf)]
 - **`arXiv 2026`** Can Jev be Your Q or Policy in Reinforcement Learning? [[paper](https://arxiv.org/abs/2610.11692v1)]
 - **`arXiv 2026`** HarnessMM: Recursive Self-Improvement for Harness Token Efficiency. [[paper](https://arxiv.org/abs/2610.32813v1)]
 - **`arXiv 2026`** ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents. [[paper](https://arxiv.org/abs/2609.17523v1)]
@@ -998,6 +1086,7 @@ Predicting an error is not the same as predicting whether assistance will fix it
 
 Deliberation resolves hard cases and produces experience that can be distilled back into fast judgment. The open question is whether this reciprocal loop transfers beyond familiar examples, rests on supervision that matches the learner's inputs, and can be sustained across changing tasks without forgetting.
 
+- **`arXiv 2026`** Self-Improvement Memory Enables Continual Recursive Self-Improvement. [[paper](https://arxiv.org/abs/2611.18856v2)]
 - **`arXiv 2026`** Learning through Internalization. [[paper](https://arxiv.org/abs/2606.20937v1)]
 - **`EMNLP 2026`** When Compression Helps and When It Hurts: Condition-Aware Analysis of Chain-of-Thought Distillation. [[paper](https://aclanthology.org/2026.emnlp-main.1543/)]
 - **`ICML 2026`** Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models. [[paper](https://proceedings.mlr.press/v306/zhao26be.html)] [[code](https://github.com/siyan-zhao/OPSD)]
@@ -1019,6 +1108,10 @@ Deliberation resolves hard cases and produces experience that can be distilled b
 
 Agent frameworks, calibration and selective prediction, adaptive computation, and reasoning distillation that the survey builds on.
 
+- **`Resource 2026`** Tokens rose 37% in October. [[link](https://openrouter.ai/data/october-2026)]
+- **`Resource 2024`** Introducing the next generation of Claude. [[link](https://www.anthropic.com/news/claude-3-family)]
+- **`arXiv 2023`** GPT-4 Technical Report. [[paper](https://arxiv.org/abs/2303.08774)]
+- **`Resource 2026`** Introduction and TypeSafe primitives. [[link](https://docs.typesafe.ai/introduction)]
 - **`Resource 2026`** Introducing System One Models & Jev. [[link](https://typesafe.ai/blog/introducing-system-one-models-and-jev)]
 - **`Hugging Face 2026`** StartLux-Decision-v1.1-4B-AutoThink: Released Model Configuration. [[model](https://huggingface.co/startlux-models/StartLux-Decision-v1.1-4B-AutoThink/blob/main/config.json)]
 - **`arXiv 2025`** Qwen3 Technical Report. [[paper](https://arxiv.org/abs/2505.09388v1)] [[code](https://github.com/QwenLM/Qwen3)]
