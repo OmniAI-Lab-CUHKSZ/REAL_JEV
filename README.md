@@ -24,23 +24,23 @@ Hehe Fan<sup>5</sup>, Baoyuan Wu<sup>1</sup>, Ming Li<sup>1†</sup>, Zheng Zhu<
 </sub></p>
 
 <p>
-<a href="https://omniai-lab-cuhksz.github.io/Jev_Survey/"><img src="https://img.shields.io/badge/Project-Website-087F75?style=for-the-badge" alt="Project website"/></a>
+<a href="https://omniai-lab-cuhksz.github.io/REAL_JEV/"><img src="https://img.shields.io/badge/Project-Website-087F75?style=for-the-badge" alt="Project website"/></a>
 <a href="https://www.preprints.org/manuscript/202611.2129/v1"><img src="https://img.shields.io/badge/Preprint-202611.2129-1E6BB8?style=for-the-badge" alt="Preprint 202611.2129"/></a>
 <a href="Jev-Like_Models_and_Decision_Systems_A_Survey.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Paper PDF"/></a>
 <a href="Supplementary_Materials.pdf"><img src="https://img.shields.io/badge/Supplement-PDF-5865F2?style=for-the-badge" alt="Supplementary material PDF"/></a>
 <a href="#jevlimit"><img src="https://img.shields.io/badge/JevLimit-Benchmark-0000FF?style=for-the-badge" alt="JevLimit benchmark"/></a>
 <a href="docs/references.md"><img src="https://img.shields.io/badge/Survey_References-316-7C3AED?style=for-the-badge" alt="316 references in the survey"/></a>
-<a href="https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey/stargazers"><img src="https://img.shields.io/github/stars/OmniAI-Lab-CUHKSZ/Jev_Survey?style=for-the-badge&logo=github&color=F5B700" alt="GitHub stars"/></a>
+<a href="https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV"><img src="https://img.shields.io/github/stars/OmniAI-Lab-CUHKSZ/REAL_JEV?style=for-the-badge&logo=github&color=F5B700" alt="GitHub stars"/></a>
 </p>
 <p>
 <img src="https://img.shields.io/badge/Coverage-Through_Dec_2026-2F5FE0?style=flat-square" alt="Coverage through December 2026"/>
 <img src="https://img.shields.io/badge/Last_Update-2026--12--07-0EA5E9?style=flat-square" alt="Last update 2026-12-07"/>
-<a href="https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-4B8278?style=flat-square" alt="PRs welcome"/></a>
+<a href="https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-4B8278?style=flat-square" alt="PRs welcome"/></a>
 </p>
 
 <p>
 <a href="#overview">Overview</a> ·
-<a href="https://omniai-lab-cuhksz.github.io/Jev_Survey/">Explore</a> ·
+<a href="https://omniai-lab-cuhksz.github.io/REAL_JEV/">Explore</a> ·
 <a href="#table-of-contents">Documentation</a> ·
 <a href="#jevlimit">JevLimit Benchmark</a> ·
 <a href="docs/references.md">Papers &amp; Resources</a> ·
@@ -68,7 +68,7 @@ Hehe Fan<sup>5</sup>, Baoyuan Wu<sup>1</sup>, Ming Li<sup>1†</sup>, Zheng Zhu<
 - **The JevLimit benchmark:** controlled tests of grounded choice and judgments at supplied agent workflow states, including how decisions respond to changing evidence and options.
 - **A curated literature collection:** all **316 references** in the survey, plus related papers, models, code, and resources.
 
-Read the [paper](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf), visit the [project website](https://omniai-lab-cuhksz.github.io/Jev_Survey/), or start with the [survey guide](docs/survey.md).
+Read the [paper](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf), visit the [project website](https://omniai-lab-cuhksz.github.io/REAL_JEV/), or start with the [survey guide](docs/survey.md).
 
 <a id="table-of-contents"></a>
 
@@ -83,11 +83,11 @@ Read the [paper](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf), visit the [
 | **Complete benchmark results** | [JevLimit: 60 configurations](docs/jevlimit-results.md) · [External benchmarks: 48 configurations](docs/external-benchmarks.md) · [CSV exports](docs/results/README.md) |
 | **Agents and applications** | [Workflow roles, runtime coordination, and learning from execution](docs/workflows.md) |
 | **Papers and resources** | [Full reference collection, organized by topic](docs/references.md) |
-| **Further discussion & insights** | [High-level perspectives on decision systems on our website](https://omniai-lab-cuhksz.github.io/Jev_Survey/) |
+| **Further discussion & insights** | [High-level perspectives on decision systems on our website](https://omniai-lab-cuhksz.github.io/REAL_JEV/) |
 
 [Browse all documentation →](docs/README.md)
 
-For further discussion, [explore our project website](https://omniai-lab-cuhksz.github.io/Jev_Survey/). We discuss when extra reasoning helps, how decision spaces can evolve, and how execution experience can improve future judgments and workflows.
+For further discussion, [explore our project website](https://omniai-lab-cuhksz.github.io/REAL_JEV/). We discuss when extra reasoning helps, how decision spaces can evolve, and how execution experience can improve future judgments and workflows.
 
 <a id="jevlimit"></a>
 
@@ -110,7 +110,7 @@ The paper reports **60 JevLimit configurations**, covering decision APIs, local 
 
 ## 📰 News
 
-- **[2026/12/06]** We release the **JevLimit benchmark** with the updated [survey PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf) and [project website](https://omniai-lab-cuhksz.github.io/Jev_Survey/). Code and data are coming soon.
+- **[2026/12/06]** We release the **JevLimit benchmark** with the updated [survey PDF](Jev-Like_Models_and_Decision_Systems_A_Survey.pdf) and [project website](https://omniai-lab-cuhksz.github.io/REAL_JEV/). Code and data are coming soon.
 - **[2026/11/20]** Our survey is available on [Preprints.org](https://www.preprints.org/manuscript/202611.2129/v1).
 
 <a id="citation"></a>
@@ -136,7 +136,7 @@ If you find this survey, JevLimit, or this repository useful, please cite our pa
 
 ## 🤝 Contributing
 
-We welcome additions and corrections. Please open an [issue](https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey/issues) or a pull request with the paper title, link, and the section where it fits in the [reference collection](docs/references.md).
+We welcome additions and corrections. Please open an [issue](https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV/issues) or a pull request with the paper title, link, and the section where it fits in the [reference collection](docs/references.md).
 
 <div align="center">
 
