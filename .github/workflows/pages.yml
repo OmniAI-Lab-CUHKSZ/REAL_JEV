@@ -1,0 +1,43 @@
+name: Publish Jev survey blog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/jev-blog-publish.zip"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: jev-survey-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract the publication package
+        run: python3 -m zipfile -e docs/jev-blog-publish.zip _site
+      - name: Check the site entry point
+        run: test -f _site/jev-survey-site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site/jev-survey-site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4
