@@ -1,0 +1,28 @@
+category,benchmark,source_url,protocols,task,scale,sufficiency,rules,updates,effects,reject,live,source_table,source_page
+General-purpose,SO-Arena,https://arxiv.org/abs/2611.15777v1,S I R C T,Mixed decisions,"2,919 tasks; 11 domains",●,◐,◐,—,●,●,2,8
+General-purpose,Broad evaluation,https://arxiv.org/abs/2609.37647v1,S I C,Mixed decisions,"37 datasets; 346,009 requests",◐,—,—,—,●,—,2,8
+General-purpose,JEVal,https://arxiv.org/abs/2610.03935v2,S I C,Mixed decisions,"36 datasets; 11,257 bilingual items",◐,—,—,—,◐,●,2,8
+General-purpose,JevBench · Benchmark Heaven,https://benchmarkheaven.com/jev-models/methodology,S,Typed decisions,"1,500 decisions per full draw",—,—,—,—,—,—,2,8
+Diagnostic,DecisionPivot,https://arxiv.org/abs/2610.28522v1,S I,Decision tasks,"40,033 items; 48 tasks",●,●,◐,—,◐,—,2,8
+Diagnostic,TypedBench,https://arxiv.org/abs/2610.11392v2,S I,Calibration / framing / scaling,9 suites,◐,●,—,—,●,—,2,8
+Diagnostic,GraphDecisionBench,https://arxiv.org/abs/2610.06354v3,S I,Graph recognition / construction,—,◐,—,—,—,—,●,2,8
+Diagnostic,JevBench · metamorphic,https://jevbench.github.io/,S I,Consistency,"50 laws; 1,200 mini-tests",—,—,—,—,—,—,2,8
+Diagnostic,Sys1Cal-v1,https://arxiv.org/abs/2609.35342v1,S I,Known-probability propositions,—,—,—,—,—,—,—,2,8
+Diagnostic,Beyond Answer Confidence,https://arxiv.org/abs/2610.01006v1,S I,Confidence,"15+ datasets; approximately 575,000 API calls",●,—,—,—,●,—,2,8
+Diagnostic,Missing-answer study,https://arxiv.org/abs/2609.39496v1,S I,Answer-present / absent arithmetic,—,—,—,—,—,●,—,2,8
+Diagnostic,Candidate-coverage transfer,https://arxiv.org/abs/2610.03387v2,S I,Missing-answer transfer,4 classification datasets,—,—,—,—,●,—,2,8
+Diagnostic,Selection-bias study,https://arxiv.org/abs/2610.35826v2,S I,Presentation bias,"1,700 questions; 8 formats",—,—,—,—,—,—,2,8
+Diagnostic,Confidence reference audit,https://arxiv.org/abs/2610.36311v1,S I,Confidence under drift,190 evaluations; 51 locales,—,—,—,—,—,—,2,8
+Diagnostic,SHIFT-JEV,https://arxiv.org/abs/2610.34329v1,S I,Domain / prior / candidate shifts,10 environments,—,—,—,—,●,—,2,8
+Robustness,JevAdvBench,https://arxiv.org/abs/2609.31142v2,S I,Single-edit attacks,"812 questions; 9,744 variants",—,—,—,—,—,—,2,8
+Robustness,DecisionRobust,https://arxiv.org/abs/2610.19118v1,S I,Text / image attacks,30 text configurations; 17 vision configurations,—,—,—,—,—,—,2,8
+Robustness,VisualJevBench,https://arxiv.org/abs/2611.25435v1,S I,Visual attacks,"800 images; 3,200 questions",—,—,—,—,—,—,2,8
+Agent / interactive,System1-Arena,https://arxiv.org/abs/2610.21244v1,S R C,Agent decisions,"105 tasks; approximately 92,000 questions",●,◐,●,◐,◐,●,2,8
+Agent / interactive,JevAgentHarness,https://arxiv.org/abs/2610.21412v1,S I R C,Agent decisions · L2,"5,314 states; 200 tasks",◐,—,—,◐,◐,●,2,8
+Agent / interactive,Paired harness study,https://arxiv.org/abs/2610.02267v1,S I,Paired decisions,"7,283 cases; 6,640 variants",◐,—,—,—,◐,—,2,8
+Agent / interactive,"Reading Right, Acting Wrong",https://arxiv.org/abs/2610.18579v1,S I R,Paired decisions,"19,663 test states",◐,●,◐,—,◐,—,2,8
+Agent / interactive,What Can't Jev Decide?,https://arxiv.org/abs/2610.24929v1,S I,State updates,738 real-world items,—,—,●,—,—,—,2,8
+Agent / interactive,Code Owns the Simulation,https://arxiv.org/abs/2610.01834v2,S I R C,Game / robot control,134 unseen ALFWorld tasks,◐,—,—,◐,—,●,2,8
+Agent / interactive,BLADE,https://arxiv.org/abs/2610.18780v1,I T,Failure attribution,"1,228 failed trajectories",—,—,—,—,—,—,2,8
+Agent / interactive,RealtimeBench,https://arxiv.org/abs/2610.20665v1,I C,Real-time control,180 tasks; 6 game types,—,—,—,—,—,●,2,8
+This work,JevLimit,jevlimit-results.md,S I,Decision reliability / supplied agent states,"11,976 GC; 3,000 focused; 3,613 main + 387 controls",●,●,●,●,●,—,2,8

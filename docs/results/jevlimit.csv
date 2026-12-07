@@ -1,0 +1,61 @@
+group,model,gc,evidence_rule_mean,evidence_sufficiency,rule_composition,evidence_changes,difficulty_weighted,macro_average,overall_accuracy,actions_effects,decision_ms_per_item,agent_ms_per_item,gc_note,evidence_rule_mean_note,evidence_sufficiency_note,rule_composition_note,evidence_changes_note,difficulty_weighted_note,macro_average_note,overall_accuracy_note,actions_effects_note,decision_ms_per_item_note,agent_ms_per_item_note,legacy_agent_release,source_page,source_table
+Decision models: API,Jev 1.14,95.01,73.67,64.38,82.95,63.52,61.82,82.60,83.20,74.12,189.33,181.17,,,,,,,,,,,,False,9,3
+Decision models: API,Jev 1.13,94.82,70.67,62.19,79.14,58.98,62.28,82.92,83.45,75.56,294.30,181.86,,,,,,,,,,,,False,9,3
+Decision models: API,pplx-decider 1.3,98.13,82.62,72.29,92.95,72.96,80.79,92.48,92.67,93.33,,197.34,,,,,,,,,,,,False,9,3
+Decision models: API,d1.2-ultra,97.55,82.10,66.95,97.24,75.37,78.76,91.58,91.81,92.16,,197.52,,,,,,,,,,,,False,9,3
+Decision models: API,heygen 1-turbo,97.21,79.86,69.52,90.19,74.26,71.73,86.93,87.54,84.44,,206.59,,,,,,,,,,,,False,9,3
+Decision models: API,microsoft 1.1,95.77,71.29,63.71,78.86,63.06,67.61,84.43,85.22,82.09,,207.62,,,,,,,,,,,,False,9,3
+Decision models: API,gemini decision 1,91.49,67.81,72.19,63.43,72.31,87.07,89.91,90.09,79.35,,263.10,,,,,,,,,,,b,True,9,3
+Decision models: API,gpt-6-luna decisions,88.24,55.86,54.48,57.24,57.78,77.12,81.61,81.98,67.45,,276.60,,,,,,,,,,,b,True,9,3
+Decision models: API,drex-v1.5,86.89,51.33,53.52,49.14,49.91,59.78,79.12,79.46,68.76,,223.55,,,,,,,,,,,,False,9,3
+Decision models: API,mammoth-1,97.26,81.19,72.29,90.10,74.54,81.21,92.56,92.80,92.94,227.55,201.16,,,,,,,,,,,,False,9,3
+Decision models: API,d1-ultra,96.99,80.52,71.90,89.14,70.65,81.97,92.84,93.00,91.63,225.44,196.22,,,,,,,,,,,,False,9,3
+Decision models: API,pplx-decider 1.2,97.14,79.00,68.00,90.00,68.80,77.42,91.07,91.20,92.03,225.40,203.83,,,,,,,,,,,,False,9,3
+Decision models: API,d1.2,97.18,76.57,66.76,86.38,66.94,67.96,86.39,86.83,86.01,214.47,196.62,,,,,,,,,,,,False,9,3
+Decision models: API,microsoft 1,97.40,73.38,62.86,83.90,57.96,59.17,80.35,80.79,80.52,221.84,209.70,,,,,,,,,,,,False,9,3
+Decision models: API,pplx-flash 1.3,97.03,69.71,62.29,77.14,53.33,57.05,79.28,79.77,75.56,187.87,178.07,,,,,,,,,,,,False,9,3
+Decision models: API,elephant-1,94.36,68.86,64.19,73.52,58.80,60.52,81.35,81.90,79.35,219.84,189.73,,,,,,,,,,,,False,9,3
+Decision models: API,pplx-flash 1.2,96.07,66.24,60.00,72.48,49.63,55.88,78.03,78.36,73.20,217.57,216.81,,,,,,,,,,,,False,9,3
+Decision models: API,clef,88.69,56.00,60.67,51.33,57.41,66.59,84.48,84.80,72.16,235.15,218.70,,,,,,,,,,,,False,9,3
+Decision models: API,drex-v2.0,90.57,52.86,55.71,50.00,44.63,59.22,80.65,80.93,73.20,237.24,223.67,,,,,,,,,,,,False,9,3
+Decision models: API,clef-omni,85.82,49.29,56.67,41.90,48.80,50.68,72.73,73.35,62.48,199.30,174.41,,,,,,,,,,,,False,9,3
+Decision models: local,Laya multilingual,51.36,31.62,30.76,32.48,26.67,27.41,31.93,30.94,23.14,16.58,37.90,,,,,,,c,,,,,False,9,3
+Decision models: local,Laya English,55.50,26.95,26.38,27.52,30.56,26.75,35.23,32.55,28.50,19.52,43.65,,,,,,,c,,,,,False,9,3
+Decision models: local,Laya typed,57.71,28.43,28.00,28.86,29.91,25.93,35.72,32.00,29.54,19.61,41.88,,,,,,,c,,,,,False,9,3
+Decision models: local,NanoJev-0.6B,26.57,33.90,31.71,36.10,33.43,25.54,31.32,29.28,23.79,67.80,109.83,,,,,,,c,,,,,False,9,3
+Decision models: local,NEV-0.8B,56.79,33.90,34.29,33.52,33.52,33.25,51.93,44.01,33.99,25.43,60.55,,,,,,,c,,,,,False,9,3
+Decision models: local,AnyJev L0,71.91,36.62,34.29,38.95,31.85,37.60,54.21,46.22,33.73,47.11,140.10,,,,,,,c,,,,,False,9,3
+Decision models: local,AnyJev raw,57.07,29.14,32.67,25.62,29.35,30.31,35.95,33.24,24.84,44.37,44.20,,,,,,,c,,,,,False,9,3
+Decision models: local,Decider-0.8B,75.91,41.33,43.05,39.62,37.78,35.50,62.06,50.24,39.61,29.94,27.13,,,,,,,c,,,,,False,9,3
+Decision models: local,Kev balanced,66.57,27.62,16.76,38.48,24.91,38.09,55.00,46.25,35.82,234.95,17.05,,,,,,,c,,,,,False,9,3
+Decision models: local,Kev runoff,65.09,25.67,15.71,35.62,24.07,37.74,53.88,46.06,36.08,162.08,66.63,,,,,,,c,,,,,False,9,3
+Decision models: local,Kev-0.8B,65.81,37.76,37.62,37.90,35.09,36.74,52.12,45.14,34.90,25.44,56.48,,,,,,,c,,,,,False,9,3
+Decision models: local,QEV-0.8B forced,77.29,38.24,44.10,32.38,36.39,39.35,64.18,51.65,41.44,36.03,37.05,,,,,,,c,,,,,False,9,3
+Decision models: local,QEV-0.8B native,77.35,39.52,42.95,36.10,36.20,40.11,63.81,51.95,41.44,36.47,36.63,,,,,,,c,,,,,False,9,3
+Decision models: local,Tev1-0.8B,74.42,34.10,40.76,27.43,37.50,36.59,57.94,48.27,36.34,51.01,67.70,,,,,,,c,,,,,False,9,3
+Decision models: local,Valen-0.8B,83.78,51.33,50.38,52.29,38.43,38.39,64.74,53.83,40.39,38.20,92.58,,,,,,,c,,,,,False,9,3
+Decision models: local,Jeva-4B,79.59,35.90,40.10,31.71,37.87,41.58,57.43,52.64,36.34,46.33,271.38,,,,,,,c,,,,,False,9,3
+Decision models: local,Kev-4B,78.54,40.48,44.57,36.38,44.26,45.54,76.75,67.01,56.73,141.71,91.15,,,,,,,c,,,,,False,9,3
+Decision models: local,Piccolo 9B,95.01,73.57,68.10,79.05,61.67,60.75,88.81,82.26,79.08,223.34,938.99,,,,,,,,,,,,False,9,3
+Decision models: local,StartLux v1 9B,92.38,56.48,53.81,59.14,46.30,55.88,87.64,78.77,70.59,76.60,175.77,,,,,,,,,,,,False,9,3
+Decision models: local,Jeeves 9B v2,,,,,,55.34,85.36,77.25,71.50,,,,,,,,,,,,,,False,9,3
+Decision models: local,StartLux AutoThink 9B,95.38,63.48,56.48,70.48,47.22,53.36,84.81,76.83,69.54,84.26,208.87,,,,,,,,,,,,False,9,3
+Decision models: local,Nimble 9B,88.79,54.81,52.29,57.33,44.54,55.72,84.97,76.28,66.93,147.64,1400.43,,,,,,,,,,,,False,9,3
+Decision models: local,AutoTrust 9B,86.01,48.14,49.33,46.95,50.19,52.37,83.54,74.79,65.49,254.85,164.91,,,,,,,,,,,,False,9,3
+Decision models: local,Clef-Flash 9B,88.92,51.00,54.38,47.62,42.78,48.94,82.18,71.85,63.53,93.19,211.08,,,,,,,,,,,,False,9,3
+Decision models: local,Kev 9B,84.87,46.67,51.71,41.62,44.91,51.99,81.99,73.79,62.35,77.77,763.24,,,,,,,,,,,,False,9,3
+Decision models: local,SII-Decision 4B,83.27,38.33,46.67,30.00,41.30,46.13,81.04,69.42,56.47,107.44,949.73,,,,,,,,,,,,False,9,3
+AR LLM baselines,Qwen3.5-0.8B,65.18,33.62,33.81,33.43,30.65,35.05,44.68,38.67,31.50,49.02,51.93,,,,,,,c,,,,,False,9,3
+AR LLM baselines,Qwen3.5-0.8B Base,63.05,34.33,32.57,36.10,30.46,35.50,52.44,44.51,33.73,30.54,19.95,,,,,,,c,,,,,False,9,3
+AR LLM baselines,Qwen3.5-4B Base,79.02,32.90,36.38,29.43,36.48,41.32,66.50,55.58,42.75,49.86,61.13,,,,,,,c,,,,,False,9,3
+AR LLM baselines,Qwen3-8B,81.87,35.43,41.71,29.14,38.24,42.52,75.01,62.55,49.02,98.60,170.78,,,,,,,c,,,,,False,9,3
+AR LLM baselines,Qwen3.5-9B,83.09,38.52,44.38,32.67,43.15,49.70,80.09,67.37,50.59,118.36,179.00,,,,,,,c,,,,,False,9,3
+AR LLM baselines,Qwen3.8-27B,86.52,48.29,49.90,46.67,54.54,,91.39,79.08,64.44,211.92,583.50,,,,,,,c,,,,,False,9,3
+AR LLM baselines,GLM 5.3 Flash,95.13,81.00,79.71,82.29,83.24,82.81,91.32,91.45,86.54,286.04,273.89,,,,,,,,,,,,False,9,3
+AR LLM baselines,MiMo V2.6 Flash,84.79,43.52,45.05,42.00,47.78,63.11,81.54,81.76,70.33,309.76,204.04,a,,,,,,,,,,,False,9,3
+AR LLM baselines,MiniMax M3.1 Flash,97.45,60.62,62.95,58.29,59.91,66.89,83.35,83.75,73.46,280.83,255.25,,,,,,,,,,,,False,9,3
+AR LLM baselines,DeepSeek-V4-Pro,98.21,,,,,,97.20,,,,,,,,,,,,,,,,False,9,3
+AR LLM baselines,DeepSeek-V4.1-Flash,98.57,,,,,,98.16,,,,,,,,,,,,,,,,False,9,3
+AR LLM baselines,HY3,85.81,46.57,48.48,44.67,53.98,,79.99,80.32,68.63,,,,,,,,,,,,,,False,9,3
+AR LLM baselines,HY4,91.61,64.81,66.95,62.67,69.44,,93.35,93.58,85.36,,,,,,,,,,,,,,False,9,3
+AR LLM baselines,HY4-flash,91.23,61.05,62.29,59.81,63.70,,87.78,88.18,78.43,,,,,,,,,,,,,,False,9,3

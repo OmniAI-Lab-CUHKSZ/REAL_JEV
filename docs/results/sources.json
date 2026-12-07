@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "file": "Jev-Like_Models_and_Decision_Systems_A_Survey.pdf",
+      "sha256": "a71598d6ce978016cfb11fd474781baa55842397b8414738805f8df9aa34fb32",
+      "tables": [
+        "2",
+        "3"
+      ],
+      "figures": [
+        "6"
+      ]
+    },
+    {
+      "file": "Supplementary_Materials.pdf",
+      "sha256": "ec9da3ec45f991e15294f20e010b5ead10ab1d3fedaccd501d2d4a60197c3cf9",
+      "tables": [
+        "S2(a)",
+        "S2(b)",
+        "S3"
+      ],
+      "sections": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ]
+    }
+  ],
+  "counts": {
+    "jevlimit_configurations": 60,
+    "jevlimit_result_columns": 11,
+    "external_configurations": 48,
+    "external_metrics": 36,
+    "external_reported_values": 1407,
+    "external_missing_values": 321,
+    "correlation_coefficients": 24,
+    "benchmark_inventory_entries": 27
+  },
+  "scope": "Aggregate results transcribed from the source PDFs. This export does not contain benchmark questions or an evaluation implementation."
+}

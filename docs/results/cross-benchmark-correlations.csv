@@ -1,0 +1,4 @@
+benchmark,evidence_sufficiency,rule_composition,facts_t1,state_updates_t2,action_selection_t3,multi_condition_t4,action_effects_t5,reject_select_t6,matched_models,source_figure,source_page
+DecisionPivot,0.87,0.75,0.70,0.40,0.42,0.45,0.73,0.85,9,6,10
+System1-Arena static,0.92,0.80,0.97,0.77,0.63,0.73,0.73,0.77,9,6,10
+SO-Arena,0.78,0.72,0.77,0.68,0.45,0.48,0.68,0.83,9,6,10
