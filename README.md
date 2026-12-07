@@ -6,8 +6,6 @@
 
 <h1><a href="assets/jev_survey_logo.pdf"><img src="assets/jev_survey_logo.png" width="46" align="middle" alt="Jev Survey logo"/></a> Jev-Like Models in Decision Systems:<br>A Survey and Benchmark</h1>
 
-<p><b>Typed Decisions · Model Construction · JevLimit Benchmark · Agentic Integration · Co-Evolution</b></p>
-
 <p>
 Yiwei Gao<sup>1*</sup>, Chenhao Zhang<sup>1*</sup>, Mingcheng Ye<sup>2*</sup>, Jiale Chen<sup>3*</sup>, Junbo Zhang<sup>1</sup>, Mingxuan Li<sup>1</sup>, Hongbin Xu<sup>4</sup>,<br>
 Hehe Fan<sup>5</sup>, Baoyuan Wu<sup>1</sup>, Ming Li<sup>1†</sup>, Zheng Zhu<sup>6</sup>, Boxin Shi<sup>7</sup>, Ehsan Adeli<sup>8</sup>
