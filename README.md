@@ -60,7 +60,7 @@ Hehe Fan<sup>5</sup>, Baoyuan Wu<sup>1</sup>, Ming Li<sup>1†</sup>, Zheng Zhu<
 
 **Decision models.** A decision model turns supplied evidence and a question into a typed judgment that software can use directly. The caller defines the answer space at inference time: `Choice` returns probabilities over options, `Score` a distribution over rating levels, and `Noul` the probability that a statement is true. **Jev**, developed by TypeSafe AI, and emerging **Jev-like models** bring this interface to tasks such as selecting sources, checking claims, and choosing actions.
 
-**Our motivation.** Agents repeatedly decide what to read, which tool to call, and whether they have enough evidence to act. Reusable judgments can reduce repeated deliberation, while reasoning and retrieval can supply what a fast judgment needs. Their value depends on how the workflow constructs options, acquires evidence, and coordinates computation, and on how execution feedback improves later decisions.
+**Our motivation.** Agents repeatedly decide what to read, which tool to call, and whether they have enough evidence to act. Reusable judgments can reduce repeated deliberation, while reasoning and retrieval can supply what a fast judgment needs. Their value depends on how the workflow constructs options, acquires evidence, coordinates computation, and on how execution feedback improves later decisions.
 
 **This project** connects **Learn to Judge → Judge to Act → Learn from Execution** through:
 
